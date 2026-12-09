@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
+    "@babel/preset-env": "^7.29.17",
     "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "prettier": "^3.10.2"
@@ -74,7 +74,7 @@
     "webpack": "5.104.1",
     "ws": "8.21.0",
     "@babel/core": "^7.29.7",
-    "@babel/preset-env": "^7.29.14",
+    "@babel/preset-env": "^7.29.17",
     "sharp": "0.35.6"
   }
 }
