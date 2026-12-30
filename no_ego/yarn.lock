@@ -4732,15 +4732,15 @@ chrome-trace-event@^1.0.2:
   resolved "https://registry.yarnpkg.com/chrome-trace-event/-/chrome-trace-event-1.0.4.tgz#05bffd7ff928465093314708c93bdfa9bd1f0f5b"
   integrity sha512-rNjApaLzuwaOTjCiT8lSDdGN1APCiqkChLMJxJPWLunPAt5fy8xgU9/jNOchV84wfIxrA0lRQB7oCT8jrn/wrQ==
 
-ci-info@2.0.0, ci-info@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
-  integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
-
-ci-info@^4.2.0:
+ci-info@4.4.0, ci-info@^4.2.0:
   version "4.4.0"
   resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-4.4.0.tgz#7d54eff9f54b45b62401c26032696eb59c8bd18c"
   integrity sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==
+
+ci-info@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/ci-info/-/ci-info-2.0.0.tgz#67a9e964be31a51e15e5010d58e6f12834002f46"
+  integrity sha512-5tK7EtrZ0N+OLFMthtqOj4fI2Jeb88C4CAZPu25LDVUgXJ0A3Js4PMGqrn0JU1W0Mh1/Z8wZzYPxqUrXeBboCQ==
 
 cjs-module-lexer@^2.2.0:
   version "2.2.1"
@@ -6733,13 +6733,13 @@ gatsby-cli@^5.16.0:
     yoga-layout-prebuilt "^1.10.0"
     yurnalist "^2.1.0"
 
-gatsby-core-utils@^4.16.0:
-  version "4.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.0.tgz#31ec88ab51272bb8a58535505633a57e8c069899"
-  integrity sha512-QCZ9BmQp3YyYxH0Wf4bofayL3vJnayqSvsBUAhKXGh/Os0fn1KMNyAjPLnW+zrGFQaK05Vjdlp99I/Wnc3M33A==
+gatsby-core-utils@^4.16.0, gatsby-core-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.1.tgz#93bdf1a45b2bbadfff3ac9cb95eb0f9510c479af"
+  integrity sha512-jUGT0x4T6Q05hBKsvfdGh/Oam9l1n3WWKfRIla3xXvMYe2ydQeAi7+aV9TZivzil/QHR/5fkoECG9wAW9Xo/fg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    ci-info "2.0.0"
+    ci-info "4.4.0"
     configstore "^5.0.1"
     fastq "^1.15.0"
     file-type "^16.5.4"
@@ -6817,14 +6817,14 @@ gatsby-plugin-emotion@^8.14.0:
     "@babel/runtime" "^7.20.13"
     "@emotion/babel-preset-css-prop" "^11.11.0"
 
-gatsby-plugin-manifest@^5.14.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.16.0.tgz#5462f503d3eb5121c4d8ac751bc706829b51a840"
-  integrity sha512-2lGnuA0Vg09yOKJIF2edTkXmtUhXNupWFDV2OIk2j2dP52P0Ezg4pLYYtM4UdtGpgqirMvwHRhgVxH/LElKHUg==
+gatsby-plugin-manifest@^5.17.0:
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.17.0.tgz#b3e2f2fc5acbf7301e637c6c2507d5b4434b335a"
+  integrity sha512-Yyzq3ZFibXqcXs/zIRPwgO18pwMc83PnZN5h9vx2EDSp8kXi5R0ggWH9bNRU6Fv4+F8m8M4tTs4M46hUwzOzMg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     semver "^7.5.3"
     sharp "^0.32.6"
 
@@ -6878,16 +6878,16 @@ gatsby-plugin-typography@^5.16.1:
   dependencies:
     "@babel/runtime" "^7.20.13"
 
-gatsby-plugin-utils@^4.16.0:
-  version "4.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.0.tgz#5d2a89cf0dd6e15779a73fba8899255cee526b02"
-  integrity sha512-5a2ui0XQBNP8vln/UyfaGBYrVpZ0oeK3fY6LjL2zx9H6wVcO5HLdjmU9yDUwQJygi2GtYW7VGQVKHfBGXMHI6A==
+gatsby-plugin-utils@^4.16.0, gatsby-plugin-utils@^4.16.1:
+  version "4.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.1.tgz#6704a4aa3a114700e2cdc0edcb7da65f3af0380a"
+  integrity sha512-hiX5AW8LJqsTr18Xi5EnArGhtQIxgy+zZ4EhcmMu/CHyCC3viHBcoIPHKMdWK1pCakxoORBSbDv6kQT6j0UWuw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     fastq "^1.16.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-sharp "^1.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-sharp "^1.16.1"
     graphql-compose "^9.0.10"
     import-from "^4.0.0"
     joi "^17.11.0"
@@ -6910,6 +6910,13 @@ gatsby-sharp@^1.16.0:
   version "1.16.0"
   resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.0.tgz#0ffbc935df3bff072b8b48cff2ac5240750de137"
   integrity sha512-Xh2MwKtr9UYQnhlv5xpLXADRG6j/9dPgTLf010jNKQmvPsETkwZ3TZwnOpIgbGYJjg50rYzSCQ9RAuYXlqLmMA==
+  dependencies:
+    sharp "^0.32.6"
+
+gatsby-sharp@^1.16.1:
+  version "1.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.1.tgz#ecae0a5c20bba20bf3206e4a61cdd0e3caa6c01e"
+  integrity sha512-T3XoZQN3txYYzKVb/cHcyZtkSb4Rk1nzJ0yApAmDVlEeYhvTMJYIKEDMOhij4oQhMr/Ldx9uRUSHpB4KvAIGxw==
   dependencies:
     sharp "^0.32.6"
 
