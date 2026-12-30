@@ -6809,10 +6809,10 @@ gatsby-parcel-config@1.16.0:
     "@parcel/transformer-js" "2.8.3"
     "@parcel/transformer-json" "2.8.3"
 
-gatsby-plugin-emotion@^8.14.0:
-  version "8.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-emotion/-/gatsby-plugin-emotion-8.16.0.tgz#03e46fcbb7ab2b745d6ea9b86325bb1bc36f9087"
-  integrity sha512-AMxgLB/ML3GEDxDSufE7M8g1jJfPJPFTztxO/NxWnjkc07v+D0BSGyCVKZa6d+yEXmuzjHf1kc/rRaIsczkG1w==
+gatsby-plugin-emotion@^8.16.1:
+  version "8.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-emotion/-/gatsby-plugin-emotion-8.16.1.tgz#79f704059c9d96d9e71eabd38bed37d2af38644d"
+  integrity sha512-yW+0GYf70obsQxSohsvvguD3L8Z9sDv81Fu3ttWaAfUb6INIU7Gju4G8eeePQeQiGl3rdkDViQu0uuNFCUgjeg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     "@emotion/babel-preset-css-prop" "^11.11.0"
