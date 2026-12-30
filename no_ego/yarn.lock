@@ -6920,16 +6920,16 @@ gatsby-sharp@^1.16.1:
   dependencies:
     sharp "^0.32.6"
 
-gatsby-source-filesystem@^5.14.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.0.tgz#5b476ca3201a2afbccd0bafb3c4597e5140de06c"
-  integrity sha512-z64lyDaonLpD1fHV8s9MYVBz2z6Mv3jwEntwt/KA4QKPJsH/qD1eKZ0OBSilGqEadzLw7EcgTGkTXBAz1gd8fg==
+gatsby-source-filesystem@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.1.tgz#6debe30cd08baa295189e36ff4b14f37316758ee"
+  integrity sha512-lFUZ/8zv2eiC3yRtYe0/60y5AXAX/qlGmp5oxSythh16O0drVXsd98L8DDljh73HrwEMXsTlQfjbjLBpERZBng==
   dependencies:
     "@babel/runtime" "^7.20.13"
     chokidar "^3.6.0"
     file-type "^16.5.4"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     mime "^3.0.0"
     pretty-bytes "^5.6.0"
     valid-url "^1.0.9"
