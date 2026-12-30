@@ -6871,10 +6871,10 @@ gatsby-plugin-typescript@^5.16.0:
     "@babel/runtime" "^7.20.13"
     babel-plugin-remove-graphql-queries "^5.16.0"
 
-gatsby-plugin-typography@^5.14.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-typography/-/gatsby-plugin-typography-5.16.0.tgz#4dec8438d45bda31b850f3c4c35a706ebe800e4b"
-  integrity sha512-XXIXxhEZz5JyPxcVbQZc/NoBcnkYls0qYqnNwrdZW+aSnAMrB61nZNCNFJZ6msD1wnwGUtoRYrqGrY4oNlNEMA==
+gatsby-plugin-typography@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-typography/-/gatsby-plugin-typography-5.16.1.tgz#9e5b0b2bc8bc81c1e19dd93088341bd368f970ce"
+  integrity sha512-9UjtEqa1Fr15HhuUeshuSPUsg5lAGpaAyUcXJQ2WidDg+igtT/kORZ3yeSkx1x0RB1tQA9q+g5/PiJYpBksLow==
   dependencies:
     "@babel/runtime" "^7.20.13"
 
